@@ -38,6 +38,9 @@ summary = "We systematically survey the literature and conduct expert studies to
 
 We systematically survey the literature and conduct expert studies to create a mechanistic, two-tier rubric for selecting the most appropriate formal language for a given problem, based on must-have properties and good-to-have rankings.
 
+[Formalism Switching Reading Group Report](https://olivianxai.github.io/posts/2026/12/05/formalism_selection)
+
 **Dates:** October 2026 – Present
 
 ![Formalism Switching for the Selection of Best Formal Languages](/img/projects/formalism-switching.png)
+
